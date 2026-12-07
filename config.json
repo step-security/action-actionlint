@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "reviewdog/action-actionlint",
+    "synced_tag": "v1.76.0",
+    "synced_commit": "320fcdd9c860767cf17fab3b20e22e739d5d02b8",
+    "archived": false
+  }
+}
