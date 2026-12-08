@@ -5,8 +5,8 @@
   "action_type": "docker",
   "upstream": {
     "repository": "reviewdog/action-actionlint",
-    "synced_tag": "v1.76.0",
-    "synced_commit": "320fcdd9c860767cf17fab3b20e22e739d5d02b8",
+    "synced_tag": "v1.85.0",
+    "synced_commit": "21b0d2b49e827194ccb5d015624c00b5a84c093b",
     "archived": false
   }
 }
