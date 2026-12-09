@@ -51,7 +51,7 @@ inputs:
     required: false
 runs:
   using: "docker"
-  image: "docker://ghcr.io/step-security/action-actionlint:v1.76.0@sha256:3cee15e56a01ef31f65cdb9477cf6fb40d9955ef4a7ffa6c8d1768e4c75b96a5" #v1.76.0
+  image: "docker://ghcr.io/step-security/action-actionlint:v1.85.0@sha256:d80cd49585d8fed43ca99d939baaf9c498efb00abec9c96f6bd75c59c90bb005" #v1.85.0
   entrypoint: /entrypoint.sh
 branding:
   color: red
