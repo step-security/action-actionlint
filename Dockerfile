@@ -1,4 +1,4 @@
-FROM python:3.15.3-alpine3.24@sha256:315e3e6a49546e67c43efebfa20a946677288ac700f2361a1726d04ed202a18c
+FROM python:3.16.0a2-alpine3.24@sha256:ccab9cdd439368f389d4821cd5a04019269ef716ce3d540b33361e3339a38325
 
 RUN apk --no-cache add git curl bash jq
 
